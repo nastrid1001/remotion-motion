@@ -1,0 +1,45 @@
+{
+  "name": "remotion-motion",
+  "version": "0.1.0",
+  "description": "Composable, props-driven audio visualization components for Remotion.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "start": "npx remotion studio src/Demo.tsx",
+    "build:lib": "tsc --outDir dist",
+    "render:demo": "npx remotion render src/Demo.tsx WidgetsDemo out/widgets-demo.mp4",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "animejs": "^3.2.2"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.477",
+    "@types/animejs": "^3.1.12",
+    "@types/react": "^18.3.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.477",
+    "typescript": "^5.7.3"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/astrid/remotion-animation-lib.git"
+  }
+}
